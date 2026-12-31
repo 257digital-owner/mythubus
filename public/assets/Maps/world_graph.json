@@ -1,0 +1,68 @@
+{
+  "title": "Mythubus Dimensional Atlas",
+  "coordinate_space": "abstract node graph",
+  "realms": [
+    {
+      "id": "last_city",
+      "name": "The Last City",
+      "biome": "neon megacity",
+      "danger": 2,
+      "connections": [
+        "eternal_kingdom",
+        "the_experiment"
+      ]
+    },
+    {
+      "id": "eternal_kingdom",
+      "name": "The Eternal Kingdom",
+      "biome": "gothic highlands",
+      "danger": 3,
+      "connections": [
+        "last_city",
+        "the_hollow",
+        "the_fracture"
+      ]
+    },
+    {
+      "id": "the_hollow",
+      "name": "The Hollow",
+      "biome": "crystal caverns",
+      "danger": 4,
+      "connections": [
+        "eternal_kingdom",
+        "the_origin"
+      ]
+    },
+    {
+      "id": "the_fracture",
+      "name": "The Fracture",
+      "biome": "broken floating dimension",
+      "danger": 5,
+      "connections": [
+        "eternal_kingdom",
+        "the_experiment"
+      ]
+    },
+    {
+      "id": "the_experiment",
+      "name": "The Experiment",
+      "biome": "sealed research complex",
+      "danger": 4,
+      "connections": [
+        "last_city",
+        "the_fracture",
+        "the_origin"
+      ]
+    },
+    {
+      "id": "the_origin",
+      "name": "The Origin",
+      "biome": "cosmic singularity",
+      "danger": 6,
+      "connections": [
+        "the_hollow",
+        "the_experiment"
+      ]
+    }
+  ]
+}

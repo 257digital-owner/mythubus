@@ -1,0 +1,8 @@
+newmtl obsidian
+Kd 0.12 0.10 0.18
+newmtl voidmetal
+Kd 0.28 0.22 0.38
+newmtl crystal
+Kd 0.22 0.62 0.82
+newmtl gold
+Kd 0.68 0.45 0.18

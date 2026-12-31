@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" role="img" aria-labelledby="title desc">
+  <title id="title">257digital</title>
+  <desc id="desc">Official 257digital wordmark</desc>
+  <defs>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f8fbff"/><stop offset=".42" stop-color="#9caed1"/><stop offset=".72" stop-color="#eef5ff"/><stop offset="1" stop-color="#687797"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#27e7ff"/><stop offset="1" stop-color="#7357ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="96" rx="18" fill="#090510" opacity=".78"/>
+  <path d="M20 48h28M32 36l14 12-14 12" fill="none" stroke="url(#cyan)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="66" y="61" fill="url(#silver)" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="800" letter-spacing="-2">257</text>
+  <text x="137" y="61" fill="#edf4ff" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="500" letter-spacing="1">digital</text>
+  <rect x="66" y="69" width="250" height="2" rx="1" fill="url(#cyan)" opacity=".9"/>
+</svg>

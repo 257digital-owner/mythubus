@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" role="img" aria-labelledby="title desc">
+  <title id="title">MYTHUBUS</title>
+  <desc id="desc">MYTHUBUS cosmic metallic wordmark</desc>
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#ffffff"/><stop offset=".18" stop-color="#9eaac4"/><stop offset=".43" stop-color="#f7faff"/><stop offset=".67" stop-color="#73809e"/><stop offset=".84" stop-color="#dfe6f5"/><stop offset="1" stop-color="#69738e"/>
+    </linearGradient>
+    <radialGradient id="orb"><stop stop-color="#bafaff"/><stop offset=".2" stop-color="#25dfff"/><stop offset=".48" stop-color="#8a50ff"/><stop offset=".72" stop-color="#27154a"/><stop offset="1" stop-color="#08040d"/></radialGradient>
+  </defs>
+  <ellipse cx="360" cy="85" rx="260" ry="58" fill="none" stroke="#6334c8" stroke-width="2" opacity=".5"/>
+  <ellipse cx="360" cy="85" rx="220" ry="42" fill="none" stroke="#25dfff" stroke-width="1" opacity=".28"/>
+  <circle cx="360" cy="20" r="38" fill="url(#orb)" opacity=".18"/>
+  <text x="360" y="122" text-anchor="middle" fill="url(#metal)" stroke="#d8e0ef" stroke-width=".7" paint-order="stroke" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="700" letter-spacing="7">MYTHUBUS</text>
+  <path d="M128 140h464" stroke="#8c61df" stroke-width="1"/>
+  <path d="M305 140h110" stroke="#57e7ff" stroke-width="3"/>
+</svg>

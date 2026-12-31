@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 72" role="img" aria-labelledby="title">
+  <title id="title">Created by 257digital</title>
+  <defs><linearGradient id="s" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9da8c1"/><stop offset=".55" stop-color="#e9efff"/><stop offset="1" stop-color="#55dff2"/></linearGradient></defs>
+  <text x="150" y="27" text-anchor="middle" fill="#aab5cc" font-family="Arial, sans-serif" font-size="10" letter-spacing="5">CREATED BY</text>
+  <text x="150" y="58" text-anchor="middle" fill="url(#s)" font-family="Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-1">257digital</text>
+</svg>

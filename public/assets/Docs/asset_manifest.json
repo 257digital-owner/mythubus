@@ -1,0 +1,27 @@
+{
+  "project": "MYTHUBUS",
+  "version": "1.0",
+  "asset_counts": {
+    "world_maps": 2,
+    "obj_models": 5,
+    "textures": 5,
+    "sprite_sheets": 2,
+    "ui_mockups": 1,
+    "art_direction_boards": 1
+  },
+  "models": [
+    "SM_Origin_Obelisk.obj",
+    "SM_Trial_Crate.obj",
+    "SM_Portal_Anchor.obj",
+    "CH_Player_Blockout.obj",
+    "WP_Riftblade_Blockout.obj"
+  ],
+  "realms": [
+    "The Last City",
+    "The Eternal Kingdom",
+    "The Hollow",
+    "The Fracture",
+    "The Experiment",
+    "The Origin"
+  ]
+}
